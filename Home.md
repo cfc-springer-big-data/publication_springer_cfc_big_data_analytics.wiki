@@ -30,7 +30,8 @@ Analysis of the Big data i.e. the heavy rush of data explosion, especially the u
 
 <p></p><p style="clear:both">
 <b>The following tentative chapters cover major research and cognate research areas (Also see the tentative chapter plan  </b>
-[Download](https://github.com/cfc-springer-big-data/publication_springer_cfc_big_data_analytics/blob/master/Chapter%20Plan.pdf)
+<a href="https://github.com/cfc-springer-big-data/publication_springer_cfc_big_data_analytics/blob/master/Chapter%20Plan.pdf" target="_blank">Download</a>
+
 </p>
 
 <p style="clear:both">
