@@ -208,18 +208,24 @@ Provides comprehensive overview of theory & praxis of big data analytics</p>
 <p>A chapter is recommended to have about 25 Pages/11550 Words (approx.) in A4 pages with. Author’s guidelines and chapter templates can be found at <a href="https://www.springer.com/gp/authors-editors/book-authors-editors/resources-guidelines/book-manuscript-guidelines">here</a>.</p>
 <hr>
 <h3>Editors</h3>
-<img class="img-responsive" id="Mridu_sahu" src="./Call for Book Chapters on Brain and Behavior Computing/ms.jpg" border="0">
+<img class="img-responsive" id="Mridu_sahu" src="https://github.com/cfc-springer-big-data/publication_springer_cfc_big_data_analytics/blob/master/Sanjiv.jpg" border="0" height="100">
 <br>
-<p><b>Dr Mridu Sahu</b><br>
-<i>National Institute of Technology (NIT) Raipur India</i><br>
-<a href="emailto:mrisahu.it@nitrr.ac.in">mrisahu.it@nitrr.ac.in</a>
+<p><b>Dr Sanjiv Sharma</b><br>
+<i>Sanjiv Sharma (MITS Gwalior IN), PhD, wrote many research articles and currently he is Asstt Professor in the Department of CSE/IT, Madhav Institute of Technology and Science Gwalior, India. </i><br>
 </p>
 <br>
-<img class="img-responsive" id="g_r_sinha" src="./Call for Book Chapters on Brain and Behavior Computing/sinha_8583.jpg" border="0">
+<img class="img-responsive" id="g_r_sinha" src="https://github.com/cfc-springer-big-data/publication_springer_cfc_big_data_analytics/blob/master/87472056_2282071681895745_3156007725050101760_oVali%20at%20DG%20Conferencee.jpg" border="0"  height="100">
 <br>
-<p><b>Dr G R Sinha</b><br>
-<i>Myanmar Institute of Information Technology (MIIT) Mandalay, Myanmar</i><br>
-<a href="emailto:gr_sinha@miit.edu.mm">gr_sinha@miit.edu.mm</a>
+<p><b>Dr Valiur Rahaman </b><br>
+<i>(MITS Gwalior IN), PhD, author of Interpretations: Essays in Literary Theory (2010), Introducing Digital Humanities (2016), Acts of Literary Theory (2017), and editor of Aesthetics of Interrogation: Astitvrasa (2017). Currently he is Asstt Professor in the Department of Humanities Madhav Institute of Technology and Science Gwalior India.</i><br>
+
+</p>
+<br>
+<img class="img-responsive" id="g_r_sinha" src="https://github.com/cfc-springer-big-data/publication_springer_cfc_big_data_analytics/blob/master/GR%20Sinha.jpg" border="0"  height="100">
+<br>
+<p><b>Dr G.R. Sinha </b><br>
+<i> (MIIT Myanmar), PhD, an ACM distinguish speaker, author and editor, is a Professor at MIIT Myanmar. After dozens of publications he has recently published "Cognitive Informatics, Computer Modelling, and Cognitive Science" (2020)</i><br>
+
 </p>
 </div>
 </div>
